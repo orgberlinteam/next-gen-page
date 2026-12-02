@@ -26,5 +26,5 @@ The site is a static build, so there is no server: the browser talks to Supabase
 2. GitHub repo > Settings > Pages > Source: **GitHub Actions**.
 3. Settings > Secrets and variables > Actions > **Secrets**: `VITE_SUPABASE_URL`, `VITE_SUPABASE_PUBLISHABLE_KEY`.
 4. Push to `main`. The site appears at `https://orgberlinteam.github.io/next-gen-page/` (set the **Variable** `BASE_PATH` to `/next-gen-page/` for this address).
-5. Custom domain: set **Variables** `CUSTOM_DOMAIN=kids.nextgenerationteam.de` and `BASE_PATH=/` (or delete it), add a DNS `CNAME` record `kids` -> `orgberlinteam.github.io`, then enable Enforce HTTPS in Pages settings.
+5. Custom domain: set **Variables** `CUSTOM_DOMAIN=kids.berlin-team.org` and `BASE_PATH=/` (or delete it), add a DNS `CNAME` record `kids` -> `orgberlinteam.github.io`, then enable Enforce HTTPS in Pages settings.
 6. Supabase > Authentication > URL configuration: add the final site URL.

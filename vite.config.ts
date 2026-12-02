@@ -4,7 +4,7 @@ import viteReact from "@vitejs/plugin-react";
 import tailwindcss from "@tailwindcss/vite";
 import tsConfigPaths from "vite-tsconfig-paths";
 
-// "/" for a custom domain (kids.nextgenerationteam.de); "/next-gen-page/" for orgberlinteam.github.io/next-gen-page.
+// "/" for a custom domain (kids.berlin-team.org); "/next-gen-page/" for orgberlinteam.github.io/next-gen-page.
 const base = process.env["BASE_PATH"] ?? "/";
 
 export default defineConfig({
